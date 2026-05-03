@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="css/styling.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <img src="images/logo-7.png" alt="My Logo">
+        </div>
+        <div class="header-text">
+            <h1>Abdulaziz Website</h1>
+            <p class="subtitle">ID: 202510801</p>
+        </div>
+    </div>
+
+    <div class="nav_menu">
+        <a href="index.html">Home</a>
+        <a href="main.html">Lists</a>
+        <a href="new.html">Table</a>
+        <a href="tablecss.html">Table CSS</a>
+        <a href="names.html">Names</a>
+        <a href="headerfooter.html">Header</a>
+        <a href="img.html">Images</a>
+        <a href="hr.html">HR Line</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+        <a href="calculator.html">Calculator</a>
+        <!-- <a href="currency.html">Currency</a> -->
+        <a href="about.html">About</a>
+    </div>
+
+    <div class="content">
+
+        <h2>Contact Form</h2>
+
+        <form action="#thanks" method="get">
+
+            <label>
+                First Name:
+                <input type="text" name="firstname" required>
+            </label>
+            <br><br>
+
+            <label>
+                Last Name:
+                <input type="text" name="lastname" required>
+            </label>
+            <br><br>
+
+            <label>
+                Email:
+                <input type="email" name="email" required>
+            </label>
+            <br><br>
+
+            <p>Gender:</p>
+            <label>
+                <input type="radio" name="gender" value="male">
+                Male
+            </label>
+            <label>
+                <input type="radio" name="gender" value="female">
+                Female
+            </label>
+
+            <br><br>
+
+            <p>Hobbies:</p>
+            <label><input type="checkbox" name="hobbies" value="sports"> Sports</label><br>
+            <label><input type="checkbox" name="hobbies" value="reading"> Reading</label><br>
+            <label><input type="checkbox" name="hobbies" value="gaming"> Gaming</label><br>
+            <label><input type="checkbox" name="hobbies" value="music"> Music</label>
+
+            <br><br>
+
+            <label>
+                Nationality:
+                <select name="nationality" required>
+                    <option value="">-- Select --</option>
+                    <option value="kuwait">Kuwait</option>
+                    <option value="ksa">Saudi Arabia</option>
+                    <option value="uae">UAE</option>
+                    <option value="qatar">Qatar</option>
+                </select>
+            </label>
+
+            <br><br>
+
+            <button type="submit" class="btn">Send</button>
+
+        </form>
+
+        <hr>
+
+        <h2 id="thanks">Thanks for submitting!</h2>
+
+    </div>
+
+    <div class="footer">
+        <p>2026 Abdulaziz</p>
+    </div>
+
+</body>
+
+</html>

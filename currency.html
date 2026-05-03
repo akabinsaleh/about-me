@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="css/styling.css">
+    <style>
+        .converter {
+            max-width: 320px;
+            margin: 20px 0;
+        }
+
+        .converter label {
+            display: block;
+            margin-top: 8px;
+        }
+
+        .converter input,
+        .converter select {
+            width: 100%;
+            padding: 6px;
+            margin-top: 4px;
+            box-sizing: border-box;
+        }
+
+        .converter button {
+            margin-top: 10px;
+            padding: 8px 14px;
+        }
+
+        .result {
+            margin-top: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <img src="images/logo-7.png" alt="My Logo">
+        </div>
+        <div class="header-text">
+            <h1>Abdulaziz Website</h1>
+            <p class="subtitle">ID: 202510801</p>
+        </div>
+    </div>
+
+    <div class="nav_menu">
+        <a href="index.html">Home</a>
+        <a href="main.html">Lists</a>
+        <a href="new.html">Table</a>
+        <a href="tablecss.html">Table CSS</a>
+        <a href="names.html">Names</a>
+        <a href="headerfooter.html">Header</a>
+        <a href="img.html">Images</a>
+        <a href="hr.html">HR Line</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+        <a href="calculator.html">Calculator</a>
+        <!-- <a href="currency.html">Currency</a> -->
+        <a href="about.html">About</a>
+    </div>
+
+    <div class="content">
+
+        <h2>Currency Converter</h2>
+        <p>Rates are fixed examples (base: USD).</p>
+
+        <div class="converter">
+            <label>Amount
+                <input type="number" id="amount" value="1">
+            </label>
+
+            <label>From
+                <select id="from">
+                    <option value="USD">USD</option>
+                    <option value="SAR">SAR</option>
+                </select>
+            </label>
+
+            <label>To
+                <select id="to">
+                    <option value="SAR">SAR</option>
+                    <option value="USD">USD</option>
+                </select>
+            </label>
+
+            <button onclick="convert()">Convert</button>
+
+            <p class="result" id="result"></p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>2026 Abdulaziz</p>
+    </div>
+
+    <script>
+        const rates = {
+            USD: 1,
+            SAR: 3.75
+        };
+
+        function convert() {
+            const amount = parseFloat(document.getElementById('amount').value);
+            const from = document.getElementById('from').value;
+            const to = document.getElementById('to').value;
+
+            if (isNaN(amount)) {
+                document.getElementById('result').textContent = 'Enter a valid amount';
+                return;
+            }
+
+            const usd = amount / rates[from];
+            const result = usd * rates[to];
+            document.getElementById('result').textContent =
+                amount + ' ' + from + ' = ' + result.toFixed(2) + ' ' + to;
+        }
+    </script>
+
+</body>
+
+</html>

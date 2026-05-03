@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="css/styling.css">
+    <style>
+        .calculator {
+            max-width: 260px;
+            margin: 5px 0;
+        }
+
+        .calc-display {
+            width: 100%;
+            padding: 8px;
+            font-size: 18px;
+            text-align: center;
+            margin-bottom: 20px;
+            box-sizing: border-box;
+        }
+
+        .calc-buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 4px;
+        }
+
+        .calc-buttons button {
+            padding: 10px 0;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <img src="images/logo-7.png" alt="My Logo">
+        </div>
+        <div class="header-text">
+            <h1>Abdulaziz Website</h1>
+            <p class="subtitle">ID: 202510801</p>
+        </div>
+    </div>
+
+    <div class="nav_menu">
+        <a href="index.html">Home</a>
+        <a href="main.html">Lists</a>
+        <a href="new.html">Table</a>
+        <a href="tablecss.html">Table CSS</a>
+        <a href="names.html">Names</a>
+        <a href="headerfooter.html">Header</a>
+        <a href="img.html">Images</a>
+        <a href="hr.html">HR Line</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+        <a href="calculator.html">Calculator</a>
+        <!-- <a href="currency.html">Currency</a> -->
+        <a href="about.html">About</a>
+    </div>
+
+    <div class="content">
+
+        <h2>Calculator</h2>
+
+        <div class="calculator">
+            <input type="text" id="display" class="calc-display" value="0" readonly>
+            <div class="calc-buttons">
+                <button onclick="press('7')">7</button>
+                <button onclick="press('8')">8</button>
+                <button onclick="press('9')">9</button>
+                <button onclick="press('/')">&divide;</button>
+
+                <button onclick="press('4')">4</button>
+                <button onclick="press('5')">5</button>
+                <button onclick="press('6')">6</button>
+                <button onclick="press('*')">&times;</button>
+
+                <button onclick="press('1')">1</button>
+                <button onclick="press('2')">2</button>
+                <button onclick="press('3')">3</button>
+                <button onclick="press('-')">-</button>
+
+                <button onclick="press('0')">0</button>
+                <button onclick="equals()">=</button>
+                <button onclick="press('+')">+</button>
+
+                <button onclick="clearAll()">C</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>2026 Abdulaziz</p>
+    </div>
+
+    <script>
+        function press(v) {
+            let d = document.getElementById('display');
+            if (d.value === '0' || d.value === 'Error') d.value = '';
+            d.value += v;
+        }
+
+        function equals() {
+            let d = document.getElementById('display');
+            try {
+                d.value = eval(d.value);
+            } catch {
+                d.value = 'Error';
+            }
+        }
+
+        function clearAll() {
+            document.getElementById('display').value = '0';
+        }
+    </script>
+
+</body>
+
+</html>

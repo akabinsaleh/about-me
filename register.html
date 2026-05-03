@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="css/styling.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <img src="images/logo-7.png" alt="My Logo">
+        </div>
+        <div class="header-text">
+            <h1>Abdulaziz Website</h1>
+            <p class="subtitle">ID: 202510801</p>
+        </div>
+    </div>
+
+    <div class="nav_menu">
+        <a href="index.html">Home</a>
+        <a href="main.html">Lists</a>
+        <a href="new.html">Table</a>
+        <a href="tablecss.html">Table CSS</a>
+        <a href="names.html">Names</a>
+        <a href="headerfooter.html">Header</a>
+        <a href="img.html">Images</a>
+        <a href="hr.html">HR Line</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+        <a href="calculator.html">Calculator</a>
+        <!-- <a href="currency.html">Currency</a> -->
+        <a href="about.html">About</a>
+    </div>
+
+    <div class="content">
+
+        <h2>Registration</h2>
+        <p>Please fill in the registration form</p>
+
+        <form action="#" method="post">
+
+            <table>
+                <tr>
+                    <td><label for="firstname">First Name</label></td>
+                    <td><input id="firstname" type="text" name="firstname"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="lastname">Last Name</label></td>
+                    <td><input id="lastname" type="text" name="lastname"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="email">Email</label></td>
+                    <td><input id="email" type="email" name="email"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="age">Age</label></td>
+                    <td><input id="age" type="number" name="age"></td>
+                </tr>
+
+                <tr>
+                    <td>Gender</td>
+                    <td>
+                        <label><input type="radio" name="gender" value="male"> Male</label>
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Course</td>
+                    <td>
+                        <label><input type="radio" name="course" value="web"> Web Development</label><br>
+                        <label><input type="radio" name="course" value="physics"> Physics</label><br>
+                        <label><input type="radio" name="course" value="cis104"> CIS 104</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" class="center">
+                        <input type="submit" value="Submit" class="btn">
+                    </td>
+                </tr>
+            </table>
+
+        </form>
+
+    </div>
+
+    <div class="footer">
+        <p>2026 Abdulaziz</p>
+    </div>
+
+</body>
+
+</html>
